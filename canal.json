@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Veios da Coroa • 0.2.3",
+    "tag_name": "veios-android-5",
+    "body": "Atualizações automáticas sem login. No menu inicial, abra Atualizações para consultar novidades. O Android pede confirmação para instalar. O jogo continua disponível offline.",
+    "assets": [
+      {
+        "name": "Veios-5.apk",
+        "size": 28419220,
+        "digest": "sha256:5d801580135d392c7691315a0dac1135e18daae9b0a5a7dce126abb0dffbde97"
+      }
+    ]
+  }
+]
