@@ -1,13 +1,15 @@
 {
- "numero": 7,
- "nome": "teste 7",
- "arquivo": "VeiosDaCoroa-teste7.zip",
- "sha256": "c4c7a2109b00567e9f8e302ea21400dcb5a889422d2a2f59123d366199788e91",
- "tamanho": 100898064,
+ "numero": 8,
+ "nome": "teste 8",
+ "arquivo": "VeiosDaCoroa-teste8.zip",
+ "sha256": "b0e2b7aa60837e3728d411e8924bf8a1ca539e850ff62671381b1d2ef80716db",
+ "tamanho": 116755384,
  "notas": [
-  "Quinze construções novas, que sobem aos poucos com andaime",
-  "Melhorias aparecem: marcos com lampião, mastro e cristais",
-  "Barco, cais, camas e portão refeitos",
-  "Prévia da obra no lugar antes de construir"
- ]
+  "Nome novo: Trono do Abismo. Capa viva, com a mão puxada para o Coração",
+  "Luta nova: combo, golpe pesado, esquiva perfeita e contra-ataque",
+  "Oito inimigos com aviso no chão e o Carcereiro, o primeiro chefe",
+  "Começo em ruínas. O salão volta a viver conforme você vence",
+  "Suas campanhas vêm junto, sem perder nada"
+ ],
+ "partes": 2
 }
