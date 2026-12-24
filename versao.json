@@ -1,13 +1,12 @@
 {
- "numero": 5,
- "nome": "teste 5",
- "arquivo": "VeiosDaCoroa-teste5.zip",
- "sha256": "994ced712b7ce21f786fb020c5aad8de2248bb600596ccd47e726ae317d6880a",
- "tamanho": 61013750,
+ "numero": 6,
+ "nome": "teste 6",
+ "arquivo": "VeiosDaCoroa-teste6.zip",
+ "sha256": "1fce0aa12553db11c7d5db6b5e33fe6082fbad8df8044aa889cbe8654f7bbbcb",
+ "tamanho": 95910060,
  "notas": [
-  "Soberano novo, igual ao da capa, com capa que balança",
-  "Goblin operário novo, com elmo, lampião e ferramentas na mão",
-  "Andar, correr, três golpes, esquiva, dano, queda e trabalho animados",
-  "Kobold e orc novos vêm na próxima"
+  "Protagonista começa do zero, sem armadura, capa ou coroa",
+  "Kobold, orc, guarda óssea, invasor e aranha refeitos",
+  "Altar, muralhas, piso, mina e cristais com textura nova"
  ]
 }
