@@ -1,5 +1,17 @@
 [
   {
+    "name": "Veios da Coroa • 0.2.4",
+    "tag_name": "veios-android-6",
+    "body": "Compatibilidade gráfica melhorada em dispositivos com limite reduzido de iluminação. Atualizações sem login, pelo menu inicial. Confirme a instalação no Android para concluir.",
+    "assets": [
+      {
+        "name": "Veios-6.apk",
+        "size": 28419220,
+        "digest": "sha256:072e106c2bc54c56e9a5a0a284fba277a7599fab3053a01054a461f352115924"
+      }
+    ]
+  },
+  {
     "name": "Veios da Coroa • 0.2.3",
     "tag_name": "veios-android-5",
     "body": "Atualizações automáticas sem login. No menu inicial, abra Atualizações para consultar novidades. O Android pede confirmação para instalar. O jogo continua disponível offline.",
