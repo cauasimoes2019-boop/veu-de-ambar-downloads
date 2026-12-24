@@ -1,15 +1,15 @@
 {
- "numero": 9,
- "nome": "teste 9",
- "arquivo": "VeiosDaCoroa-teste9.zip",
- "sha256": "ea724885ae02e692f8b53a34b65ea96ecdc1402c1aae17275e49c70cf3d9f51a",
- "tamanho": 126134694,
+ "numero": 10,
+ "nome": "teste 10",
+ "arquivo": "VeiosDaCoroa-teste10.zip",
+ "sha256": "39d451b63effab10aeec8f735537e5691e840783029be2bf4a03570e9ad08ca9",
+ "tamanho": 128823118,
  "notas": [
-  "Cada campanha nasce diferente: um berço, um dom de 18 e mana própria (tecla F)",
-  "Suba de nível e escolha um poder entre cartas",
-  "Armas e armaduras em seis raridades, que aparecem no corpo (tecla C)",
-  "O Coração tem cinco níveis: abre tropa, obras, vagas e reacende o salão",
-  "Forja no altar, e o troféu do Carcereiro vira peça única"
+  "A Descida: salas sorteadas, duas portas com o prêmio à mostra e chefe a cada 5 andares",
+  "Quatro chefes novos, 21 ecos e o Veio, que você precisa conquistar",
+  "Suba com tudo ou arrisque mais. Cair deixa metade do que pegou lá embaixo",
+  "Baú, fonte e barqueiro. Oito peças únicas feitas com troféu",
+  "A boca vermelha fica na parede norte do salão, depois da sua origem"
  ],
  "partes": 2
 }
