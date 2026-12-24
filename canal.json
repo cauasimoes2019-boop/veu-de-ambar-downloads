@@ -1,5 +1,17 @@
 [
   {
+    "name": "Veios da Coroa • 0.3.0",
+    "tag_name": "veios-android-7",
+    "body": "Duelo 1 × 1 no mesmo Wi-Fi ou treino contra a IA. Domine três postos e evolua seu exército. Campanha com territórios, novas construções, experiência e tarefas automáticas. Uma ordem direta tem prioridade.",
+    "assets": [
+      {
+        "name": "Veios-7.apk",
+        "size": 28460698,
+        "digest": "sha256:009574b1e9c2a09272dc5b5627f4dee01907f5f5c6aaeea7176dab9463a53bf6"
+      }
+    ]
+  },
+  {
     "name": "Veios da Coroa • 0.2.4",
     "tag_name": "veios-android-6",
     "body": "Compatibilidade gráfica melhorada em dispositivos com limite reduzido de iluminação. Atualizações sem login, pelo menu inicial. Confirme a instalação no Android para concluir.",
