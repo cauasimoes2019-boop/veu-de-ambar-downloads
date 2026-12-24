@@ -1,14 +1,13 @@
 {
- "numero": 4,
- "nome": "teste 4",
- "arquivo": "VeiosDaCoroa-teste4.zip",
- "sha256": "ba606ab232e5c054e2c75e9be75acac41140f932b844bc3b6a4f4cee90442b49",
- "tamanho": 40201527,
+ "numero": 5,
+ "nome": "teste 5",
+ "arquivo": "VeiosDaCoroa-teste5.zip",
+ "sha256": "994ced712b7ce21f786fb020c5aad8de2248bb600596ccd47e726ae317d6880a",
+ "tamanho": 61013750,
  "notas": [
-  "Interface nova, a Mesa de Guerra, com minimapa e retratos",
-  "Ficha da criatura em 3D na tecla I",
-  "Tela de Ajustes para vídeo, som e tamanho das letras",
-  "Luz, névoa e água novas",
-  "O jogo passa a se atualizar sozinho por este botão"
+  "Soberano novo, igual ao da capa, com capa que balança",
+  "Goblin operário novo, com elmo, lampião e ferramentas na mão",
+  "Andar, correr, três golpes, esquiva, dano, queda e trabalho animados",
+  "Kobold e orc novos vêm na próxima"
  ]
 }
