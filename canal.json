@@ -1,5 +1,17 @@
 [
   {
+    "name": "Veios da Coroa • 0.4.0",
+    "tag_name": "veios-android-8",
+    "body": "Explore sete áreas além da Atalaia. Em Comando, selecione aliados e abra Mapa para marchar junto ou enviar apenas a tropa. Mundo em rede conecta duas campanhas pelo mesmo Wi-Fi. Encontrem-se no Farol dos Ecos. O combate é opcional e acontece no terreno com recuo dos derrotados. As sedes estão protegidas.",
+    "assets": [
+      {
+        "name": "Veios-8.apk",
+        "size": 28456610,
+        "digest": "sha256:b6671a0eb690431cd4a9f45ef7cf313fcfacfe89750a63528b290b115b0942cf"
+      }
+    ]
+  },
+  {
     "name": "Veios da Coroa • 0.3.0",
     "tag_name": "veios-android-7",
     "body": "Duelo 1 × 1 no mesmo Wi-Fi ou treino contra a IA. Domine três postos e evolua seu exército. Campanha com territórios, novas construções, experiência e tarefas automáticas. Uma ordem direta tem prioridade.",
