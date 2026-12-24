@@ -1,15 +1,15 @@
 {
- "numero": 8,
- "nome": "teste 8",
- "arquivo": "VeiosDaCoroa-teste8.zip",
- "sha256": "b0e2b7aa60837e3728d411e8924bf8a1ca539e850ff62671381b1d2ef80716db",
- "tamanho": 116755384,
+ "numero": 9,
+ "nome": "teste 9",
+ "arquivo": "VeiosDaCoroa-teste9.zip",
+ "sha256": "ea724885ae02e692f8b53a34b65ea96ecdc1402c1aae17275e49c70cf3d9f51a",
+ "tamanho": 126134694,
  "notas": [
-  "Nome novo: Trono do Abismo. Capa viva, com a mão puxada para o Coração",
-  "Luta nova: combo, golpe pesado, esquiva perfeita e contra-ataque",
-  "Oito inimigos com aviso no chão e o Carcereiro, o primeiro chefe",
-  "Começo em ruínas. O salão volta a viver conforme você vence",
-  "Suas campanhas vêm junto, sem perder nada"
+  "Cada campanha nasce diferente: um berço, um dom de 18 e mana própria (tecla F)",
+  "Suba de nível e escolha um poder entre cartas",
+  "Armas e armaduras em seis raridades, que aparecem no corpo (tecla C)",
+  "O Coração tem cinco níveis: abre tropa, obras, vagas e reacende o salão",
+  "Forja no altar, e o troféu do Carcereiro vira peça única"
  ],
  "partes": 2
 }
