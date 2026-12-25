@@ -1,15 +1,14 @@
 {
- "numero": 14,
- "nome": "teste 14",
- "arquivo": "VeiosDaCoroa-teste14.zip",
- "sha256": "ffe76f6ac49811989d617d7cc9a4c6832d431479eda91a6303ef13bc2eb36209",
- "tamanho": 169786714,
+ "numero": 15,
+ "nome": "teste 15",
+ "arquivo": "VeiosDaCoroa-teste15.zip",
+ "sha256": "409af355d9a4c7bdaafec8850ab5eb847ff4fb0a8eea1a610c69276f04c326e4",
+ "tamanho": 252874917,
  "notas": [
-  "Corrigido: clicar em Nascer aqui, no fim da roda, volta a funcionar.",
-  "O altar continua aberto depois da compra. Dá para chamar vários de uma vez.",
-  "Tropa cheia: o botão de mais vagas pisca no altar.",
-  "No Comando, Postura, Classe, Chamar e Armar agora respondem.",
-  "O menu avisa quando está sem internet para procurar versão nova."
+  "Seis raças refeitas: rosto, corpo e sete ofícios diferentes em cada uma",
+  "Cada dungeon tem arquitetura e chão próprios da raça",
+  "Tecla V: o chamado da raça, diferente em cada povo",
+  "Durante a invasão, o salão ataca quem entrou"
  ],
- "partes": 2
+ "partes": 3
 }
