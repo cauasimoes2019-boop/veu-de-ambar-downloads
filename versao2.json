@@ -1,15 +1,15 @@
 {
- "numero": 12,
- "nome": "teste 12",
- "arquivo": "VeiosDaCoroa-teste12.zip",
- "sha256": "930f59b92b718604e360a660a98c2c319541eced1f848b9aadc6bca613820134",
- "tamanho": 151406124,
+ "numero": 13,
+ "nome": "teste 13",
+ "arquivo": "VeiosDaCoroa-teste13.zip",
+ "sha256": "86e59479d3a9d24dcbeea27489df68fc06d80162cfc7b378b0f8657c095e193b",
+ "tamanho": 169785563,
  "notas": [
-  "Três giros no começo: berço, dom e dungeon. Você fica com um dos três.",
-  "Seis povos com tropa, poder e salão próprios: de goblin a dragão.",
-  "Mais de mil dungeons diferentes, com marca e veia próprias.",
-  "Para girar, use Nova campanha no menu. A sua campanha atual continua salva.",
-  "O jogo abre na última campanha jogada. Rede corrigida para arqueiro e mago."
+  "Música própria para cada povo, tambor, invasão, chefe e Descida.",
+  "Jornada: três metas sempre à vista e uma peça a cada cinco. Tecla J.",
+  "42 conquistas que valem para todas as campanhas e viram título.",
+  "Troque qualquer tecla em Ajustes. Os botões laterais do mouse também servem.",
+  "Gráfico automático e sala cheia bem mais leve. F3 mostra os números."
  ],
  "partes": 2
 }
