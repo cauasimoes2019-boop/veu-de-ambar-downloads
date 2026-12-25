@@ -1,15 +1,15 @@
 {
- "numero": 10,
- "nome": "teste 10",
- "arquivo": "VeiosDaCoroa-teste10.zip",
- "sha256": "39d451b63effab10aeec8f735537e5691e840783029be2bf4a03570e9ad08ca9",
- "tamanho": 128823118,
+ "numero": 11,
+ "nome": "teste 11",
+ "arquivo": "VeiosDaCoroa-teste11.zip",
+ "sha256": "d9159616497b250f87040cb98e1fdd6541ee01061b5234171d3b6abd61e2db20",
+ "tamanho": 130922752,
  "notas": [
-  "A Descida: salas sorteadas, duas portas com o prêmio à mostra e chefe a cada 5 andares",
-  "Quatro chefes novos, 21 ecos e o Veio, que você precisa conquistar",
-  "Suba com tudo ou arrisque mais. Cair deixa metade do que pegou lá embaixo",
-  "Baú, fonte e barqueiro. Oito peças únicas feitas com troféu",
-  "A boca vermelha fica na parede norte do salão, depois da sua origem"
+  "Senhores rivais marcham com aviso, em levas, pelo portão e pelo rio",
+  "Ataque a casa deles e escolha: tomar o Coração ou fazer jurar",
+  "Arqueiro, mago, curandeiro e porteiro. Torres atiram e armadilhas furam",
+  "Dê nome a um herói da tropa e leve gente com você na Descida",
+  "Mercador e mercenário aparecem no portão"
  ],
  "partes": 2
 }
