@@ -1,15 +1,15 @@
 {
- "numero": 11,
- "nome": "teste 11",
- "arquivo": "VeiosDaCoroa-teste11.zip",
- "sha256": "d9159616497b250f87040cb98e1fdd6541ee01061b5234171d3b6abd61e2db20",
- "tamanho": 130922752,
+ "numero": 12,
+ "nome": "teste 12",
+ "arquivo": "VeiosDaCoroa-teste12.zip",
+ "sha256": "930f59b92b718604e360a660a98c2c319541eced1f848b9aadc6bca613820134",
+ "tamanho": 151406124,
  "notas": [
-  "Senhores rivais marcham com aviso, em levas, pelo portão e pelo rio",
-  "Ataque a casa deles e escolha: tomar o Coração ou fazer jurar",
-  "Arqueiro, mago, curandeiro e porteiro. Torres atiram e armadilhas furam",
-  "Dê nome a um herói da tropa e leve gente com você na Descida",
-  "Mercador e mercenário aparecem no portão"
+  "Três giros no começo: berço, dom e dungeon. Você fica com um dos três.",
+  "Seis povos com tropa, poder e salão próprios: de goblin a dragão.",
+  "Mais de mil dungeons diferentes, com marca e veia próprias.",
+  "Para girar, use Nova campanha no menu. A sua campanha atual continua salva.",
+  "O jogo abre na última campanha jogada. Rede corrigida para arqueiro e mago."
  ],
  "partes": 2
 }
