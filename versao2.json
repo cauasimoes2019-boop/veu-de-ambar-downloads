@@ -1,15 +1,15 @@
 {
- "numero": 13,
- "nome": "teste 13",
- "arquivo": "VeiosDaCoroa-teste13.zip",
- "sha256": "86e59479d3a9d24dcbeea27489df68fc06d80162cfc7b378b0f8657c095e193b",
- "tamanho": 169785563,
+ "numero": 14,
+ "nome": "teste 14",
+ "arquivo": "VeiosDaCoroa-teste14.zip",
+ "sha256": "ffe76f6ac49811989d617d7cc9a4c6832d431479eda91a6303ef13bc2eb36209",
+ "tamanho": 169786714,
  "notas": [
-  "Música própria para cada povo, tambor, invasão, chefe e Descida.",
-  "Jornada: três metas sempre à vista e uma peça a cada cinco. Tecla J.",
-  "42 conquistas que valem para todas as campanhas e viram título.",
-  "Troque qualquer tecla em Ajustes. Os botões laterais do mouse também servem.",
-  "Gráfico automático e sala cheia bem mais leve. F3 mostra os números."
+  "Corrigido: clicar em Nascer aqui, no fim da roda, volta a funcionar.",
+  "O altar continua aberto depois da compra. Dá para chamar vários de uma vez.",
+  "Tropa cheia: o botão de mais vagas pisca no altar.",
+  "No Comando, Postura, Classe, Chamar e Armar agora respondem.",
+  "O menu avisa quando está sem internet para procurar versão nova."
  ],
  "partes": 2
 }
