@@ -1,15 +1,14 @@
 {
- "numero": 16,
- "nome": "teste 16",
- "arquivo": "VeiosDaCoroa-teste16.zip",
- "sha256": "1c3be87527f988e47cf54089854d59e0975901462dbfdcf9ba99e11ef76ef339",
- "tamanho": 270714488,
+ "numero": 17,
+ "nome": "teste 17",
+ "arquivo": "VeiosDaCoroa-teste17.zip",
+ "sha256": "31c59648260aeae643eafdf30f9b4deec67a164c10ec93b44fdf33d8f9432874",
+ "tamanho": 284078930,
  "notas": [
-  "Protagonista novo: rosto, corpo, roupa e cabelo refeitos",
-  "Movimentos novos e três golpes próprios por arma",
-  "Rolamento, queda e reação ao apanhar",
-  "O rosto pisca, olha o inimigo, sente dor e sorri na vitória",
-  "Cada raça para, anda e comemora do seu jeito"
+  "Crie seu personagem: corpo, rosto, cabelo, barba e cores",
+  "Cicatriz, sardas, orelha e três desenhos de marca",
+  "Abra em Aparência no menu, ou ao começar uma campanha",
+  "O retrato do canto agora é o seu personagem"
  ],
  "partes": 4
 }
