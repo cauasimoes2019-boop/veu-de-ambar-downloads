@@ -1,14 +1,15 @@
 {
- "numero": 17,
- "nome": "teste 17",
- "arquivo": "VeiosDaCoroa-teste17.zip",
- "sha256": "31c59648260aeae643eafdf30f9b4deec67a164c10ec93b44fdf33d8f9432874",
- "tamanho": 284078930,
+ "numero": 18,
+ "nome": "teste 18",
+ "arquivo": "VeiosDaCoroa-teste18.zip",
+ "sha256": "c5d221f84f474c9a7df5f6ba5fe82590fc4e2aa578f11b40e436afe08e886483",
+ "tamanho": 284097022,
  "notas": [
-  "Crie seu personagem: corpo, rosto, cabelo, barba e cores",
-  "Cicatriz, sardas, orelha e três desenhos de marca",
-  "Abra em Aparência no menu, ou ao começar uma campanha",
-  "O retrato do canto agora é o seu personagem"
+  "Cartas saíram: agora você distribui pontos em seis atributos",
+  "Armas e habilidades melhoram com o uso",
+  "Escolha em que andar nasceu, do 1 ao 12",
+  "Fundo evolui mais rápido e é muito mais perigoso",
+  "Inimigo fraco dá menos experiência, mas nunca zero"
  ],
  "partes": 4
 }
