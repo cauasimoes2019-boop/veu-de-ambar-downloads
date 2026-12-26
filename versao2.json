@@ -1,14 +1,15 @@
 {
- "numero": 15,
- "nome": "teste 15",
- "arquivo": "VeiosDaCoroa-teste15.zip",
- "sha256": "409af355d9a4c7bdaafec8850ab5eb847ff4fb0a8eea1a610c69276f04c326e4",
- "tamanho": 252874917,
+ "numero": 16,
+ "nome": "teste 16",
+ "arquivo": "VeiosDaCoroa-teste16.zip",
+ "sha256": "1c3be87527f988e47cf54089854d59e0975901462dbfdcf9ba99e11ef76ef339",
+ "tamanho": 270714488,
  "notas": [
-  "Seis raças refeitas: rosto, corpo e sete ofícios diferentes em cada uma",
-  "Cada dungeon tem arquitetura e chão próprios da raça",
-  "Tecla V: o chamado da raça, diferente em cada povo",
-  "Durante a invasão, o salão ataca quem entrou"
+  "Protagonista novo: rosto, corpo, roupa e cabelo refeitos",
+  "Movimentos novos e três golpes próprios por arma",
+  "Rolamento, queda e reação ao apanhar",
+  "O rosto pisca, olha o inimigo, sente dor e sorri na vitória",
+  "Cada raça para, anda e comemora do seu jeito"
  ],
- "partes": 3
+ "partes": 4
 }
