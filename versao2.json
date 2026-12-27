@@ -1,15 +1,15 @@
 {
- "numero": 19,
- "nome": "teste 19",
- "arquivo": "VeiosDaCoroa-teste19.zip",
- "sha256": "f80e3e356e94a64c2e36386321dd8bbdfd3d2ac1232f9ada8f775deba9521f4c",
- "tamanho": 284117270,
+ "numero": 20,
+ "nome": "teste 20",
+ "arquivo": "VeiosDaCoroa-teste20.zip",
+ "sha256": "a737aa1e8cbc4ab2fc71a295c6f60f01e45dcec35eb310bf1f0981ee4a6c4f25",
+ "tamanho": 284214157,
  "notas": [
-  "O jogo agora é um mundo online só, com o seu nome",
-  "Personagem, casa e tropa ficam no servidor",
-  "Outros jogadores aparecem com nome e rosto",
-  "Se a conexão cair, o jogo para e nada se perde",
-  "Todos começam de novo: campanhas antigas não entram"
+  "Subterrâneo aberto: um andar inteiro com 280 cavernas para achar a pé",
+  "Mapa que nasce vazio e guarda só o que você enxergou",
+  "Luta em dupla: arma, dom e tropa ferem os mesmos inimigos, com queda para cada um",
+  "O mundo não para mais com telas abertas, e Esc virou menu por cima do jogo",
+  "Chefe só dá prêmio a quem causou pelo menos 10% do dano"
  ],
  "partes": 4
 }
