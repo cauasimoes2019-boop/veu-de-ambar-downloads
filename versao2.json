@@ -1,15 +1,15 @@
 {
- "numero": 22,
- "nome": "teste 22",
- "arquivo": "VeiosDaCoroa-teste22.zip",
- "sha256": "44defe311dc4486a51c770d4a486ed359ffb52c78c88c6daba06a172260988bb",
- "tamanho": 284282086,
+ "numero": 23,
+ "nome": "teste 23",
+ "arquivo": "VeiosDaCoroa-teste23.zip",
+ "sha256": "798422c0e764bc73125f8eb26e02dc654298bb6c914c3d8bac02faf0705bfeec",
+ "tamanho": 284299152,
  "notas": [
-  "Quatro andares abertos. Ache a passagem, vença o guardião e desça a pé",
-  "Sua casa agora fica no andar em que você nasceu. Do 5 ao 12, no 4 por enquanto",
-  "Posto em cada andar: cura, guarda âmbar, viaja e é onde você acorda",
-  "Clãs e hordas cercam postos. Com você fora do jogo eles não caem",
-  "Ao cair, metade do âmbar fica mesmo no chão, esperando você"
+  "Batedores: mande alguém da tropa olhar qualquer ponto do mapa, até no escuro",
+  "O relato volta com a hora de tudo. Pode vir ferido, com boato, ou não voltar",
+  "O que ele contou aparece tracejado no mapa, e dá para ir até lá",
+  "O batedor continua andando mesmo com você fora do jogo",
+  "Corrigido: a guarda do posto podia morrer sozinha logo depois de plantar"
  ],
  "partes": 4
 }
