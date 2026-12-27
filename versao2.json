@@ -1,15 +1,15 @@
 {
- "numero": 24,
- "nome": "teste 24",
- "arquivo": "VeiosDaCoroa-teste24.zip",
- "sha256": "4f3be84228c99e76f7bc3021611431e05250abd0bcd5a355b7a50fc0480f3687",
- "tamanho": 284320310,
+ "numero": 25,
+ "nome": "teste 25",
+ "arquivo": "VeiosDaCoroa-teste25.zip",
+ "sha256": "a271a97fe1b260f2ea1a7abc7364030dbcf3bdf04e12363449fe868a64707802",
+ "tamanho": 284336693,
  "notas": [
-  "Andares 5 a 8 abertos, com quatro guardiões novos",
-  "Do andar 5 para baixo os clãs conversam: presente, serviço, pacto, guerra e paz",
-  "Cada jogador tem a própria fama com cada clã",
-  "Quem nasceu do 5 ao 8 agora tem a casa no próprio andar",
-  "Corrigido: Esc fecha a tela do posto"
+  "Andares 9 a 12 abertos, com quatro guardiões e quatro senhores novos",
+  "Tire os vassalos, vença o senhor, plante um posto e o andar é seu",
+  "Ranking de fama do servidor: mapa (M), botão Fama",
+  "Quem nasceu do 9 ao 12 agora tem a casa no próprio andar",
+  "Corrigido: guarda de clã que às vezes não aparecia"
  ],
  "partes": 4
 }
