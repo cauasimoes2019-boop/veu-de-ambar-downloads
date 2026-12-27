@@ -1,15 +1,15 @@
 {
- "numero": 21,
- "nome": "teste 21",
- "arquivo": "VeiosDaCoroa-teste21.zip",
- "sha256": "d453ed7577e196d9b48131b9ab4b7218f2cc92407e059bcb5eb6d3f2c9faf4b2",
- "tamanho": 284243538,
+ "numero": 22,
+ "nome": "teste 22",
+ "arquivo": "VeiosDaCoroa-teste22.zip",
+ "sha256": "44defe311dc4486a51c770d4a486ed359ffb52c78c88c6daba06a172260988bb",
+ "tamanho": 284282086,
  "notas": [
-  "O mundo anda sozinho: quatro clãs em guerra, mesmo com todos fora",
-  "Exércitos e caravanas marcham de verdade pelas galerias",
-  "Fendas: dungeons que nascem sozinhas, crescem e soltam hordas",
-  "Notícias no mapa contam o que aconteceu enquanto você estava fora",
-  "Se a conexão de um cair, os monstros ficam com o outro"
+  "Quatro andares abertos. Ache a passagem, vença o guardião e desça a pé",
+  "Sua casa agora fica no andar em que você nasceu. Do 5 ao 12, no 4 por enquanto",
+  "Posto em cada andar: cura, guarda âmbar, viaja e é onde você acorda",
+  "Clãs e hordas cercam postos. Com você fora do jogo eles não caem",
+  "Ao cair, metade do âmbar fica mesmo no chão, esperando você"
  ],
  "partes": 4
 }
