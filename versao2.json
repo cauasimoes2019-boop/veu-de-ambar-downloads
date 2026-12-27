@@ -1,15 +1,15 @@
 {
- "numero": 18,
- "nome": "teste 18",
- "arquivo": "VeiosDaCoroa-teste18.zip",
- "sha256": "c5d221f84f474c9a7df5f6ba5fe82590fc4e2aa578f11b40e436afe08e886483",
- "tamanho": 284097022,
+ "numero": 19,
+ "nome": "teste 19",
+ "arquivo": "VeiosDaCoroa-teste19.zip",
+ "sha256": "f80e3e356e94a64c2e36386321dd8bbdfd3d2ac1232f9ada8f775deba9521f4c",
+ "tamanho": 284117270,
  "notas": [
-  "Cartas saíram: agora você distribui pontos em seis atributos",
-  "Armas e habilidades melhoram com o uso",
-  "Escolha em que andar nasceu, do 1 ao 12",
-  "Fundo evolui mais rápido e é muito mais perigoso",
-  "Inimigo fraco dá menos experiência, mas nunca zero"
+  "O jogo agora é um mundo online só, com o seu nome",
+  "Personagem, casa e tropa ficam no servidor",
+  "Outros jogadores aparecem com nome e rosto",
+  "Se a conexão cair, o jogo para e nada se perde",
+  "Todos começam de novo: campanhas antigas não entram"
  ],
  "partes": 4
 }
