@@ -1,15 +1,15 @@
 {
- "numero": 20,
- "nome": "teste 20",
- "arquivo": "VeiosDaCoroa-teste20.zip",
- "sha256": "a737aa1e8cbc4ab2fc71a295c6f60f01e45dcec35eb310bf1f0981ee4a6c4f25",
- "tamanho": 284214157,
+ "numero": 21,
+ "nome": "teste 21",
+ "arquivo": "VeiosDaCoroa-teste21.zip",
+ "sha256": "d453ed7577e196d9b48131b9ab4b7218f2cc92407e059bcb5eb6d3f2c9faf4b2",
+ "tamanho": 284243538,
  "notas": [
-  "Subterrâneo aberto: um andar inteiro com 280 cavernas para achar a pé",
-  "Mapa que nasce vazio e guarda só o que você enxergou",
-  "Luta em dupla: arma, dom e tropa ferem os mesmos inimigos, com queda para cada um",
-  "O mundo não para mais com telas abertas, e Esc virou menu por cima do jogo",
-  "Chefe só dá prêmio a quem causou pelo menos 10% do dano"
+  "O mundo anda sozinho: quatro clãs em guerra, mesmo com todos fora",
+  "Exércitos e caravanas marcham de verdade pelas galerias",
+  "Fendas: dungeons que nascem sozinhas, crescem e soltam hordas",
+  "Notícias no mapa contam o que aconteceu enquanto você estava fora",
+  "Se a conexão de um cair, os monstros ficam com o outro"
  ],
  "partes": 4
 }
