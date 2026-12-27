@@ -1,15 +1,15 @@
 {
- "numero": 23,
- "nome": "teste 23",
- "arquivo": "VeiosDaCoroa-teste23.zip",
- "sha256": "798422c0e764bc73125f8eb26e02dc654298bb6c914c3d8bac02faf0705bfeec",
- "tamanho": 284299152,
+ "numero": 24,
+ "nome": "teste 24",
+ "arquivo": "VeiosDaCoroa-teste24.zip",
+ "sha256": "4f3be84228c99e76f7bc3021611431e05250abd0bcd5a355b7a50fc0480f3687",
+ "tamanho": 284320310,
  "notas": [
-  "Batedores: mande alguém da tropa olhar qualquer ponto do mapa, até no escuro",
-  "O relato volta com a hora de tudo. Pode vir ferido, com boato, ou não voltar",
-  "O que ele contou aparece tracejado no mapa, e dá para ir até lá",
-  "O batedor continua andando mesmo com você fora do jogo",
-  "Corrigido: a guarda do posto podia morrer sozinha logo depois de plantar"
+  "Andares 5 a 8 abertos, com quatro guardiões novos",
+  "Do andar 5 para baixo os clãs conversam: presente, serviço, pacto, guerra e paz",
+  "Cada jogador tem a própria fama com cada clã",
+  "Quem nasceu do 5 ao 8 agora tem a casa no próprio andar",
+  "Corrigido: Esc fecha a tela do posto"
  ],
  "partes": 4
 }
