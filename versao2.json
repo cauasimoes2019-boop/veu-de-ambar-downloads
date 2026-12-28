@@ -1,20 +1,20 @@
 {
- "numero": 28,
- "nome": "teste 28",
- "arquivo": "VeiosDaCoroa-teste28.zip",
- "sha256": "4823e136e279252a32ab1cba9ab75d5073007f03179582a1094eab30388e4f69",
- "tamanho": 284504434,
+ "numero": 29,
+ "nome": "teste 29",
+ "arquivo": "VeiosDaCoroa-teste29.zip",
+ "sha256": "c73987afd63f635e19c1eceb7e134f107474cb516f1b8eeb3f7d8cae90ada4cd",
+ "tamanho": 300572869,
  "notas": [
-  "Jogo inteiro em inglês. Troque em Ajustes, Idioma",
-  "Em inglês, o jogo se chama Abyss Throne",
-  "Poeira do ar mais bonita, sem quadradinhos",
-  "Mapa vazio não cobre mais o nome da sua casa"
+  "Galerias novas: mina, leitos, lago, forja, pátio, jardim, santuário, escadaria e feira",
+  "Construa Abrir galeria e entre pelo arco norte. Mais áreas abrem com o Coração",
+  "Com o Coração no máximo, o salão ganha o trono",
+  "Seu progresso continua igual"
  ],
  "notas_en": [
-  "The whole game in English. Change it in Settings, Language",
-  "In English, the game is called Abyss Throne",
-  "Softer dust in the air, with no little squares",
-  "The empty map no longer covers the name of your home"
+  "New galleries: mine, beds, lake, forge, yard, garden, sanctuary, great stair and fair",
+  "Build Open gallery and enter by the north arch. The Heart opens more areas",
+  "With the Heart at its highest, the hall gets its throne",
+  "Your progress stays the same"
  ],
  "partes": 4
 }
