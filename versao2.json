@@ -1,15 +1,15 @@
 {
- "numero": 25,
- "nome": "teste 25",
- "arquivo": "VeiosDaCoroa-teste25.zip",
- "sha256": "a271a97fe1b260f2ea1a7abc7364030dbcf3bdf04e12363449fe868a64707802",
- "tamanho": 284336693,
+ "numero": 27,
+ "nome": "teste 27",
+ "arquivo": "VeiosDaCoroa-teste27.zip",
+ "sha256": "ab9d3f9767549712384f390533a948071c130d2e30be29980b6e14addc3712c4",
+ "tamanho": 284387235,
  "notas": [
-  "Andares 9 a 12 abertos, com quatro guardiões e quatro senhores novos",
-  "Tire os vassalos, vença o senhor, plante um posto e o andar é seu",
-  "Ranking de fama do servidor: mapa (M), botão Fama",
-  "Quem nasceu do 9 ao 12 agora tem a casa no próprio andar",
-  "Corrigido: guarda de clã que às vezes não aparecia"
+  "Guerra entre jogadores: arrombe a porta, invada a casa e quebre o Coração",
+  "Quem perde morre: renasce do zero ou vira andarilho, sem casa",
+  "O cristal do vencido fica com você, e ele pode vir buscar",
+  "Duelo sem perdas e aliança, no mapa (M), botão Guerra e aliança",
+  "Nas primeiras 48 horas, só se invade com o dono jogando"
  ],
  "partes": 4
 }
