@@ -1,15 +1,20 @@
 {
- "numero": 27,
- "nome": "teste 27",
- "arquivo": "VeiosDaCoroa-teste27.zip",
- "sha256": "ab9d3f9767549712384f390533a948071c130d2e30be29980b6e14addc3712c4",
- "tamanho": 284387235,
+ "numero": 28,
+ "nome": "teste 28",
+ "arquivo": "VeiosDaCoroa-teste28.zip",
+ "sha256": "4823e136e279252a32ab1cba9ab75d5073007f03179582a1094eab30388e4f69",
+ "tamanho": 284504434,
  "notas": [
-  "Guerra entre jogadores: arrombe a porta, invada a casa e quebre o Coração",
-  "Quem perde morre: renasce do zero ou vira andarilho, sem casa",
-  "O cristal do vencido fica com você, e ele pode vir buscar",
-  "Duelo sem perdas e aliança, no mapa (M), botão Guerra e aliança",
-  "Nas primeiras 48 horas, só se invade com o dono jogando"
+  "Jogo inteiro em inglês. Troque em Ajustes, Idioma",
+  "Em inglês, o jogo se chama Abyss Throne",
+  "Poeira do ar mais bonita, sem quadradinhos",
+  "Mapa vazio não cobre mais o nome da sua casa"
+ ],
+ "notas_en": [
+  "The whole game in English. Change it in Settings, Language",
+  "In English, the game is called Abyss Throne",
+  "Softer dust in the air, with no little squares",
+  "The empty map no longer covers the name of your home"
  ],
  "partes": 4
 }
