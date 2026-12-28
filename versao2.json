@@ -1,19 +1,21 @@
 {
- "numero": 29,
- "nome": "teste 29",
- "arquivo": "VeiosDaCoroa-teste29.zip",
- "sha256": "c73987afd63f635e19c1eceb7e134f107474cb516f1b8eeb3f7d8cae90ada4cd",
- "tamanho": 300572869,
+ "numero": 30,
+ "nome": "teste 30",
+ "arquivo": "VeiosDaCoroa-teste30.zip",
+ "sha256": "5e1be612f7b4498c02946ee9cf600f68b8edc3501f4d905e8096cb330955be68",
+ "tamanho": 300688382,
  "notas": [
-  "Galerias novas: mina, leitos, lago, forja, pátio, jardim, santuário, escadaria e feira",
-  "Construa Abrir galeria e entre pelo arco norte. Mais áreas abrem com o Coração",
-  "Com o Coração no máximo, o salão ganha o trono",
+  "Cavernas e caminhos com visual novo: rocha, teto, água, cristais e plantas",
+  "Cada andar tem uma região: vale, raízes, geodo, lava, cidade, lago, ponte ou ossada",
+  "Galerias da casa com cachoeira, Ponte do Abismo e neblina em cada área",
+  "Entrar nas galerias não enche mais a tela de laranja",
   "Seu progresso continua igual"
  ],
  "notas_en": [
-  "New galleries: mine, beds, lake, forge, yard, garden, sanctuary, great stair and fair",
-  "Build Open gallery and enter by the north arch. The Heart opens more areas",
-  "With the Heart at its highest, the hall gets its throne",
+  "New look for caves and paths: rock, ceiling, water, crystals and plants",
+  "Each floor has a region: valley, roots, geode, lava, city, lake, bridge or bones",
+  "Home galleries with a waterfall, the Abyss Bridge and mist in each area",
+  "Entering the galleries no longer fills the screen with orange",
   "Your progress stays the same"
  ],
  "partes": 4
