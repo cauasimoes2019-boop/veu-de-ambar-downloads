@@ -1,22 +1,22 @@
 {
- "numero": 32,
- "nome": "teste 32",
- "arquivo": "VeiosDaCoroa-teste32.zip",
- "sha256": "a2980bb9139a80031fe36b6194c495b75a8083a1dad2b1e738505d5963de923c",
- "tamanho": 305847012,
+ "numero": 33,
+ "nome": "teste 33",
+ "arquivo": "VeiosDaCoroa-teste33.zip",
+ "sha256": "0bff9486d04b199fd56b539868eb483836bb6043f568670fb16e3fe630126a5f",
+ "tamanho": 312042517,
  "notas": [
-  "As passagens mudam de lugar toda semana, e cada andar tem um dono para derrubar",
-  "Fendas e senhores rivais agora se enfrentam no mundo aberto, sem salas",
-  "Coração do nível 1 ao 10, seis ordens para a tropa, patentes e oficiais",
-  "Atenção: qualquer um da tropa pode morrer de vez, até herói e Lenda",
-  "Personagens, golpes e os 12 andares com visual novo"
+  "Cada raça com dois ofícios só dela: goblin ladrão, orc berserker, ósseo necromante",
+  "Atenção: arqueiros, magos e outros da tropa viram o ofício novo da raça deles",
+  "Talento sorteado em cada criatura e caminhos ao virar Veterano e Lenda",
+  "Uma construção só da sua raça, e invasões mais fortes",
+  "Rostos, trajes, criaturas, golpes, luz e os 12 andares com visual novo"
  ],
  "notas_en": [
-  "Passages move every week, and each floor has an owner to bring down",
-  "Rifts and rival lords are now fought in the open world, no more rooms",
-  "Heart from level 1 to 10, six troop orders, ranks and officers",
-  "Beware: anyone in your troop can die for good, even heroes and Legends",
-  "Characters, blows and all 12 floors with new looks"
+  "Two trades unique to each race: goblin thief, orc berserker, bone necromancer",
+  "Heads up: archers, mages and others become the new trade of their race",
+  "Random talent in every creature, and paths as Veteran and Legend",
+  "A building only your race can raise, and stronger invasions",
+  "New looks: faces, outfits, creatures, blows, light and all 12 floors"
  ],
  "partes": 4
 }
