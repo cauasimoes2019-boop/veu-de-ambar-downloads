@@ -1,22 +1,22 @@
 {
- "numero": 31,
- "nome": "teste 31",
- "arquivo": "VeiosDaCoroa-teste31.zip",
- "sha256": "b42b518121e7311fb398e9182c0646e33f9e434c7508eaddd924da783e033f82",
- "tamanho": 305798248,
+ "numero": 32,
+ "nome": "teste 32",
+ "arquivo": "VeiosDaCoroa-teste32.zip",
+ "sha256": "a2980bb9139a80031fe36b6194c495b75a8083a1dad2b1e738505d5963de923c",
+ "tamanho": 305847012,
  "notas": [
-  "A lava queima: dá para entrar, mas você pega fogo e perde vida",
-  "Golpe pesado na beira joga o inimigo na lava",
-  "Os 12 andares com visual novo: rocha, água, luz e plantas próprias",
-  "Personagens, golpes, altar e bolsa com acabamento novo",
-  "Seu progresso continua igual"
+  "As passagens mudam de lugar toda semana, e cada andar tem um dono para derrubar",
+  "Fendas e senhores rivais agora se enfrentam no mundo aberto, sem salas",
+  "Coração do nível 1 ao 10, seis ordens para a tropa, patentes e oficiais",
+  "Atenção: qualquer um da tropa pode morrer de vez, até herói e Lenda",
+  "Personagens, golpes e os 12 andares com visual novo"
  ],
  "notas_en": [
-  "Lava burns: you can step in, but you catch fire and lose health",
-  "A heavy blow near the edge throws the enemy into the lava",
-  "All 12 floors with new looks: their own rock, water, light and plants",
-  "Characters, blows, altar and bag with a new finish",
-  "Your progress stays the same"
+  "Passages move every week, and each floor has an owner to bring down",
+  "Rifts and rival lords are now fought in the open world, no more rooms",
+  "Heart from level 1 to 10, six troop orders, ranks and officers",
+  "Beware: anyone in your troop can die for good, even heroes and Legends",
+  "Characters, blows and all 12 floors with new looks"
  ],
  "partes": 4
 }
