@@ -1,22 +1,22 @@
 {
- "numero": 33,
- "nome": "teste 33",
- "arquivo": "VeiosDaCoroa-teste33.zip",
- "sha256": "0bff9486d04b199fd56b539868eb483836bb6043f568670fb16e3fe630126a5f",
- "tamanho": 312042517,
+ "numero": 34,
+ "nome": "teste 34",
+ "arquivo": "VeiosDaCoroa-teste34.zip",
+ "sha256": "613c24c641960fb06da61f74f977fe59c2e78ac51b4af42a54f4b99d2242d8d9",
+ "tamanho": 339921355,
  "notas": [
-  "Cada raça com dois ofícios só dela: goblin ladrão, orc berserker, ósseo necromante",
-  "Atenção: arqueiros, magos e outros da tropa viram o ofício novo da raça deles",
-  "Talento sorteado em cada criatura e caminhos ao virar Veterano e Lenda",
-  "Uma construção só da sua raça, e invasões mais fortes",
-  "Rostos, trajes, criaturas, golpes, luz e os 12 andares com visual novo"
+  "Quatro raças novas: slime, golem, aranha e fungo. São dez para escolher",
+  "Escolha sua raça, seu dom e seu lugar. A roleta acabou",
+  "Povos rivais no andar: aliança, guerra, exércitos e disputa por terra",
+  "Ranking e prova da semana, com estátua e coroa. Saiu o duelo",
+  "Poderes, golpes, chefes, caminhos e tela de luta com visual novo"
  ],
  "notas_en": [
-  "Two trades unique to each race: goblin thief, orc berserker, bone necromancer",
-  "Heads up: archers, mages and others become the new trade of their race",
-  "Random talent in every creature, and paths as Veteran and Legend",
-  "A building only your race can raise, and stronger invasions",
-  "New looks: faces, outfits, creatures, blows, light and all 12 floors"
+  "Four new races: slime, golem, spider and fungus. Ten to choose from",
+  "Choose your race, your gift and your home. No more roulette",
+  "Rival peoples on your floor: alliances, war, armies and land disputes",
+  "Weekly ranking and trial, with statue and crown. Duels are gone",
+  "New looks for powers, blows, bosses, paths and the battle screen"
  ],
  "partes": 4
 }
